@@ -166,15 +166,7 @@
             
             <p data-editable="hero-subtitle" class="text-lg sm:text-2xl text-gray-100 font-medium max-w-2xl mx-auto mb-8 leading-relaxed" contenteditable="true">Satu Olesan Memeknya Langsung Becek Cuma Karena Bau Kamu.</p>
 
-            <!-- Product Visual Mockup -->
-            <div class="my-10 flex justify-center">
-                <div class="relative group w-full max-w-2xl">
-                    <div class="absolute -inset-1 bg-gradient-to-r from-exoticPink-500 via-champagne-400/60 to-purple-600 rounded-3xl blur opacity-45 group-hover:opacity-75 transition duration-500"></div>
-                    <div class="relative fancy-border rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center gap-7">
-                        <div class="relative shrink-0">
-                            <img src="https://placehold.co/240x300/141419/ff3b8d?text=FEROMONE%0A30ml" alt="Botol Parfum Feromon" class="w-44 h-52 object-cover rounded-2xl border-2 border-exoticPink-400/50 shadow-2xl">
-                            <span class="absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap bg-black/90 border border-champagne-400/50 text-champagne-300 text-[11px] font-bold px-3 py-1 rounded-full shadow">
-                                ★ 4.9/5 (1.420+ Review)
+            
                             </span>
                         </div>
                         <div class="text-left">
@@ -697,78 +689,6 @@
         const orderSuccess = document.getElementById('orderSuccess');
         let isEditMode = false;
 
-        function triggerOrder(titleKey, priceKey) {
-            if (isEditMode) return;
-            const titleEl = document.querySelector(`[data-editable="${titleKey}"]`);
-            const priceEl = document.querySelector(`[data-editable="${priceKey}"]`);
-            const packageName = titleEl ? titleEl.innerText.trim() : 'Paket Pilihan';
-            const price = priceEl ? priceEl.innerText.trim() : '';
-            openOrderModal(packageName, price);
-        }
-
-        function openOrderModal(packageName, price) {
-            packageInfo.textContent = `${packageName} — ${price}`;
-            checkoutForm.classList.remove('hidden');
-            orderSuccess.classList.add('hidden');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeOrderModal() {
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function submitOrder(e) {
-            e.preventDefault();
-            checkoutForm.classList.add('hidden');
-            orderSuccess.classList.remove('hidden');
-            checkoutForm.reset();
-        }
-
-        function toggleEditMode() {
-            isEditMode = !isEditMode;
-            document.body.classList.toggle('edit-mode', isEditMode);
-            const label = document.getElementById('editBtnLabel');
-            const btn = document.getElementById('toggleEditBtn');
-            const heroLink = document.getElementById('heroCtaLink');
-
-            if (isEditMode) {
-                label.textContent = 'Mode Edit: ON';
-                btn.classList.replace('bg-exoticPink-600', 'bg-emerald-600');
-                btn.classList.replace('hover:bg-exoticPink-500', 'hover:bg-emerald-500');
-                if (heroLink) heroLink.removeAttribute('href');
-            } else {
-                label.textContent = 'Mode Edit: OFF';
-                btn.classList.replace('bg-emerald-600', 'bg-exoticPink-600');
-                btn.classList.replace('hover:bg-emerald-500', 'hover:bg-exoticPink-500');
-                if (heroLink) heroLink.setAttribute('href', '#penawaran');
-            }
-
-            document.querySelectorAll('[data-editable]').forEach(el => {
-                el.contentEditable = isEditMode ? 'true' : 'false';
-            });
-        }
-
-        function openResetModal() {
-            document.getElementById('resetModal').classList.remove('hidden');
-            document.getElementById('resetModal').classList.add('flex');
-        }
-
-        function closeResetModal() {
-            document.getElementById('resetModal').classList.add('hidden');
-            document.getElementById('resetModal').classList.remove('flex');
-        }
-
-        let activePosterTargetId = null;
-        window.selectPosterImage = function(posterId) {
-            if (!isEditMode) return;
-            activePosterTargetId = posterId;
-            document.getElementById('posterFileInput').click();
-        };
-    </script>
-
-  
     </script>
 
 </body></html>
