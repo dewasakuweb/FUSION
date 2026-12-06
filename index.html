@@ -145,32 +145,8 @@
             
             <p data-editable="hero-subtitle" class="text-lg sm:text-2xl text-gray-100 font-medium max-w-2xl mx-auto mb-8 leading-relaxed" contenteditable="true">Satu Olesan Memeknya Langsung Becek Cuma Karena Bau Kamu.</p>
 
-            
-                            </span>
-                        </div>
-                        <div class="text-left">
-                            <div class="flex items-center gap-2 mb-2">
-                                <h3 data-editable="prod-name" class="font-serif text-3xl font-extrabold text-white" contenteditable="true">FEROMONE</h3>
-                                <span class="text-xs font-bold bg-exoticPink-500/20 text-exoticPink-300 border border-exoticPink-400/40 px-2.5 py-0.5 rounded-md">EXTRACTO 30ML</span>
-                            </div>
-                            <p data-editable="prod-desc" class="text-sm sm:text-base text-gray-200 mb-5 leading-relaxed" contenteditable="true">Parfum feromon paling jahat yang pernah ada. Dirancang biar wanita di sekitarmu tiba-tiba basah, deg-degan, dan susah nahan nafsu pas nyium bau badan kamu. Bukan wangi biasa. Ini senjata biar dia langsung “lapar” sama kamu.</p>
-                            <div class="space-y-2.5 text-sm text-white font-medium">
-                                <div class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-exoticPink-400"></i> <span data-editable="prod-feat-1" contenteditable="true">Reaksi aroma kerasa dalam 5–10 menit</span></div>
-                                <div class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-exoticPink-400"></i> <span data-editable="prod-feat-2" contenteditable="true">Bikin lawan jenis otomatis nengok &amp; betah</span></div>
-                                <div class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-exoticPink-400"></i> <span data-editable="prod-feat-3" contenteditable="true">Ratusan cowok udah buktiin &amp; repeat order</span></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- CTA Button -->
-            <div class="mt-8">
-                <a id="heroCtaLink" class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-exoticPink-600 via-exoticPink-500 to-exoticPink-400 hover:brightness-110 text-white font-extrabold text-base sm:text-lg px-9 py-4 rounded-2xl border border-pink-300/40 glow-pink glow-pink-hover transition-all duration-300 transform hover:-translate-y-1">
-                    <i class="fa-solid fa-fire text-champagne-300"></i> <span data-editable="hero-cta" contenteditable="true">AMANKAN SEKARANG&nbsp;</span>
-                </a>
-                <p data-editable="hero-micro" class="text-xs sm:text-sm text-gray-200 font-medium mt-3.5 flex items-center justify-center gap-2" contenteditable="true">Packing polos rapat (nama produk disamarkan 100% aman)</p>
-            </div>
+        
+           
 
             <!-- POSTER 4:5 #1 — DIBAWAH TOMBOL AMANKAN SEKARANG -->
             <div class="mt-12 max-w-[340px] sm:max-w-[380px] mx-auto">
@@ -639,34 +615,7 @@
         </div>
     </div>
 
-    <!-- JavaScript untuk Countdown Timer, Modal Interaktif & Auto-Save Editor -->
-    <script>
-        let totalSeconds = (3 * 3600) + (48 * 60) + 12;
-
-        function updateTimers() {
-            if (totalSeconds <= 0) return;
-            totalSeconds--;
-
-            const hours = Math.floor(totalSeconds / 3600);
-            const minutes = Math.floor((totalSeconds % 3600) / 60);
-            const seconds = totalSeconds % 60;
-
-            const formattedTime = 
-                String(hours).padStart(2, '0') + ':' + 
-                String(minutes).padStart(2, '0') + ':' + 
-                String(seconds).padStart(2, '0');
-
-            const mainTimer = document.getElementById('main-timer');
-            if (mainTimer) mainTimer.textContent = formattedTime;
-        }
-
-        setInterval(updateTimers, 1000);
-
-        const modal = document.getElementById('orderModal');
-        const packageInfo = document.getElementById('modalPackageInfo');
-        const checkoutForm = document.getElementById('checkoutForm');
-        const orderSuccess = document.getElementById('orderSuccess');
-        let isEditMode = false;
+   
 
     </script>
 
